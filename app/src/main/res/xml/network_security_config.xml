@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Allow cleartext (HTTP) traffic untuk RSS feeds -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">kompas.com</domain>
+        <domain includeSubdomains="true">detik.com</domain>
+        <domain includeSubdomains="true">tempo.co</domain>
+        <domain includeSubdomains="true">news.google.com</domain>
+    </domain-config>
+</network-security-config>

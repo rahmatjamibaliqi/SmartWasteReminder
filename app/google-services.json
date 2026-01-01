@@ -1,0 +1,29 @@
+ {
+  "project_info": {
+    "project_number": "865004857934",
+    "project_id": "smartwastereminder",
+    "storage_bucket": "smartwastereminder.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:865004857934:android:bf45210c4ec5514b10311f",
+        "android_client_info": {
+          "package_name": "com.example.smartwastereminder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIiFS6SS2zwhqmCeoFawGx4wJnfPW2XYA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

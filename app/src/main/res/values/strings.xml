@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name">Smart Waste Reminder</string>
+    <string name="app_name_full">Smart Waste Reminder</string>
+
+    <!-- Login Screen -->
+    <string name="login_subtitle">Masuk ke akun Anda</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_skip_login">Masuk Tanpa Login</string>
+    <string name="register_text">Belum punya akun? Daftar</string>
+
+    <!-- Register Screen -->
+    <string name="register_title">Daftar Akun</string>
+    <string name="hint_full_name">Nama Lengkap</string>
+    <string name="hint_confirm_password">Konfirmasi Password</string>
+    <string name="hint_rt">RT</string>
+    <string name="hint_rw">RW</string>
+    <string name="hint_address">Alamat Lengkap</string>
+    <string name="btn_register">Daftar</string>
+
+    <!-- Main Screen -->
+    <string name="loading_news">📡 Memuat berita terbaru…</string>
+    <string name="failed_load_news">❌ Gagal memuat berita. Coba lagi nanti.</string>
+    <string name="reward_message">🎉 +10 Poin &amp; +5 Koin untuk laporan Anda!</string>
+
+    <!-- Login Required Dialog -->
+    <string name="login_required_title">Login Diperlukan</string>
+    <string name="login_required_message">Anda harus login terlebih dahulu untuk menggunakan fitur ini.</string>
+    <string name="cancel">Batal</string>
+
+    <!-- Recycling Info -->
+    <string name="recycling_info_title">Info Daur Ulang</string>
+    <string name="legend_title">Legenda:</string>
+    <string name="legend_bank_sampah">Bank Sampah</string>
+    <string name="legend_tps_3r">TPS 3R</string>
+    <string name="legend_laporan_sampah">Laporan Sampah</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Profil</string>
+    <string name="logout_title">Logout</string>
+    <string name="logout_message">Apakah Anda yakin ingin keluar?</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="logout_success">✅ Berhasil logout</string>
+    <string name="login_prompt">Anda belum login. Silakan login untuk melihat profil.</string>
+
+    <!-- Report Screen -->
+    <string name="report_title">Lapor Sampah Menumpuk</string>
+    <string name="take_photo">📷 Ambil Foto</string>
+    <string name="get_location">📍 Pilih Lokasi</string>
+    <string name="description_hint">Deskripsi laporan…</string>
+    <string name="submit_report">Kirim Laporan</string>
+    <string name="photo_required">📷 Mohon ambil foto sampah terlebih dahulu</string>
+    <string name="location_required">📍 Mohon pilih lokasi laporan</string>
+    <string name="description_required">✍️ Mohon isi deskripsi laporan</string>
+    <string name="report_success">✅ Laporan berhasil dikirim!</string>
+    <string name="report_failed">❌ Gagal mengirim laporan</string>
+
+    <!-- Schedule Screen -->
+    <string name="schedule_title">Jadwal Pengambilan Sampah</string>
+    <string name="no_schedule">Belum ada jadwal pengambilan sampah.\nLaporkan sampah untuk membuat jadwal.</string>
+    <string name="pickup_schedule_title">🚚 Jadwal Penjemputan</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Riwayat Laporan</string>
+    <string name="no_history">Belum ada riwayat laporan</string>
+
+    <!-- Map Picker -->
+    <string name="map_picker_title">Pilih Lokasi</string>
+    <string name="finding_location">📡 Mencari lokasi Anda…</string>
+    <string name="waiting_gps">⏳ Menunggu GPS… Mohon tunggu sebentar</string>
+    <string name="location_detected">✅ Lokasi terdeteksi! Tap peta untuk mengubah.</string>
+    <string name="select_location_first">⚠️ Silakan pilih lokasi di peta terlebih dahulu</string>
+    <string name="confirm_location">Konfirmasi Lokasi</string>
+    <string name="find_me">Temukan Saya</string>
+
+    <!-- Tracking Screen -->
+    <string name="tracking_title">Tracking Petugas</string>
+    <string name="officer_arrived">✅ Petugas sudah tiba!</string>
+    <string name="pickup_completed">✅ Petugas sudah tiba! Penjemputan selesai.</string>
+    <string name="schedule_not_found">⚠️ Schedule not found</string>
+
+    <!-- Validation Messages -->
+    <string name="fill_all_fields">Mohon isi semua field wajib</string>
+    <string name="invalid_email">Format email tidak valid</string>
+    <string name="password_mismatch">Password tidak cocok</string>
+    <string name="password_min_length">Password minimal 6 karakter</string>
+    <string name="register_success">✅ Registrasi berhasil! Silakan login</string>
+    <string name="email_already_used">Email sudah terdaftar</string>
+    <string name="no_internet">Tidak ada koneksi internet</string>
+    <string name="weak_password">Password terlalu lemah</string>
+
+    <!-- Permissions -->
+    <string name="location_granted">✅ Izin lokasi diberikan</string>
+    <string name="location_denied">⚠️ Izin lokasi ditolak</string>
+    <string name="camera_denied">Izin kamera ditolak</string>
+
+    <!-- Navigation Drawer (unused but kept for compatibility) -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <!-- Accessibility -->
+    <string name="logo_desc">Logo</string>
+    <string name="banner_icon_desc">Banner Icon</string>
+    <string name="history_icon_desc">History</string>
+    <string name="notification_icon_desc">Notification</string>
+    <string name="profile_icon_desc">Profile</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_schedule">Jadwal</string>
+    <string name="nav_report">Lapor</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_profile">Profil</string>
+</resources>
